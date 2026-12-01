@@ -1,15 +1,13 @@
 # Manutenção do perfil
 
-A apresentação principal está em `README.md`; as descrições técnicas completas ficam em `docs/PROJETOS.md`. Os três destaques públicos aparecem primeiro, seguidos dos sistemas privados, tecnologias e catálogo recolhido por categoria. Os resumos foram conferidos em setembro de 2026 usando a listagem autenticada dos repositórios, seus READMEs e, para ferramentas locais, a documentação disponível no workspace.
+O [perfil](../README.md) apresenta três projetos em detalhe e reúne os demais repositórios públicos por área. As [notas de engenharia](./PROJETOS.md) explicam decisões de implementação e guardam o catálogo anterior de sistemas privados e experimentos locais.
 
-## Conteúdo
+## Atualizar o conteúdo
 
-- O catálogo cobre os 16 repositórios de projetos da conta nessa revisão: 9 públicos e 7 privados. O repositório do perfil fica fora da contagem.
-- A seção adicional reúne ferramentas locais documentadas. Cópias de terceiros e pastas sem informação suficiente não foram tratadas como projetos autorais.
-- Projetos privados recebem nome, descrição funcional e tecnologias. Não colocar aqui credenciais, endereços internos, dados de clientes, arquivos de execução ou links que só funcionam com acesso privado.
-- Confirmar o estado atual antes de atualizar uma descrição. Em particular: EasySSH-Ios ainda contém Android/Kotlin; LibrasApp tem limitações de reconhecimento; a animação de avatar do BodyMap360 está no roadmap.
-- AgentCaixa não foi incluído: o endereço antigo não estava acessível na revisão.
-- As contagens são editoriais, não métricas em tempo real. Atualizar os títulos dos catálogos junto com inclusões, exclusões ou mudanças de visibilidade.
+- Em 1º de dezembro de 2026, a conta tinha 14 repositórios públicos de projetos, além do repositório do perfil. Os três destaques e as onze entradas do catálogo cobrem esse conjunto.
+- Para revisar a lista, consultar a [conta pública](https://github.com/Pexe171?tab=repositories) ou executar `gh api --paginate users/Pexe171/repos --jq '.[] | select(.private == false) | .name'`. Conferir o README de cada projeto novo ou renomeado.
+- Usar o nome do produto no texto e o endereço do repositório no link. Por exemplo, o Browser Orchestrator está em `TwitchAds`. Conferir a plataforma na árvore do projeto quando houver ambiguidade, como em `EasySSH-Ios`.
+- Vincular decisões técnicas à documentação ou ao arquivo que as implementa. Distinguir resultados medidos, recursos documentados e experimentos.
 
 ## Identidade e animação
 
@@ -23,7 +21,7 @@ As tags `picture` selecionam composições próprias até 600 px: a abertura com
 - Linha de abertura: 1,1 segundo.
 - Sinal e fluxo: uma execução de 4 e 3,8 segundos, respectivamente.
 - Todos os efeitos param automaticamente e têm versão estática com `prefers-reduced-motion`.
-- O conteúdo final permanece visível mesmo sem suporte à animação; as imagens têm texto alternativo no README.
+- O conteúdo final permanece visível mesmo sem suporte à animação; as imagens têm texto alternativo no perfil e nas notas de engenharia.
 
 ## Regenerar os gráficos
 
